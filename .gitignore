@@ -1,0 +1,50 @@
+# ------------------------------------
+# Node.js / Bağımlılıklar (Dependencies)
+# ------------------------------------
+# Tüm klasörlerdeki node_modules klasörlerini yoksayar
+node_modules/
+# npm debug log'ları
+npm-debug.log
+.npm/
+.yarn-integrity
+
+# ------------------------------------
+# Derleme (Build) ve Çıktı (Output) Dizini
+# ------------------------------------
+# En yaygın çıktı dizinleri (örn: React, Webpack, Babel)
+/dist/
+/build/
+/out/
+/temp/
+/tmp/
+
+# ------------------------------------
+# IDE ve Editör Dosyaları
+# ------------------------------------
+# Visual Studio Code (VS Code) ayarları
+.vscode/
+# JetBrains IDE'leri (IntelliJ, WebStorm, vb.)
+.idea/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Vim
+*.swp
+*.bak
+*~
+
+# ------------------------------------
+# İşletim Sistemi (OS) Dosyaları
+# ------------------------------------
+# macOS
+.DS_Store
+# Windows Thumbnail Cache
+Thumbs.db
+
+# ------------------------------------
+# Test, Coverage ve Crash Dosyaları
+# ------------------------------------
+/coverage/
+*.log
+*.err
+*.pid
